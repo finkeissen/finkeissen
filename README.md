@@ -1,3 +1,5 @@
+**Books & preview PDFs:** [ekkehard.finkeissen.name/research-program](https://ekkehard.finkeissen.name/research-program/) · [English](https://ekkehard.finkeissen.name/research-program/en/) · [Amazon](https://www.amazon.de/dp/B0F74J5ZD3) · [Ekkehard Finkeissen – Diploma physicist, PhD in medical informatics](https://github.com/finkeissen/research-program)
+
 ## Maximally Truth-Seeking Pipeline for Reliable & Auditable AI
 
 *This repository documents an evolving research-program dedicated to establishing structural logical rigor, rather than presenting a finished software product.*
