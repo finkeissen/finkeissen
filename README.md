@@ -29,7 +29,7 @@ The following cyclical pipeline is a **constraint architecture for epistemic gov
 - Not an absolute or unquestionable knowledge-base
 - Not an LLM wrapper
 
-**Pipeline Status (July 2026)**: The architecture is **actively maintained** and evolves sequentially. It is intentionally still in a research and refinement phase.
+**Pipeline Status (December 2026)**: The architecture is **actively maintained** and evolves sequentially. It is intentionally still in a research and refinement phase.
 
 **Current Maturity**
 - **research-program** — Mature epistemic core and admissibility rules (conceptually stable)
@@ -37,8 +37,9 @@ The following cyclical pipeline is a **constraint architecture for epistemic gov
 - **matrix** — First curated knowledge instantiations (in active development)
 - **hypotheses** — Early stage with initial falsifiable claims
 - **predictions** — Early stage with verifiable projection artifacts
+- **accountability** — Draft: general concepts of accountability and quality management; programme-specific parts not yet published
 - **legacy** — Stable non-operational archive
-- **learn / invest / life** — Application layers (varying maturity)
+- **invest / life** — Application layers (varying maturity)
 
 **Overall**: Actively maintained · Sequentially evolving · Deliberately minimal. Not yet a production-ready framework. Contributions welcome under the architectural constraints of the research-program.
 
@@ -86,6 +87,9 @@ https://github.com/finkeissen/mms
 ## 📈 Step 5 – Predictions
 **Planning**: operationally verifiable projections derived from hypotheses and matrix. https://github.com/finkeissen/predictions
 
+## 🧭 Accountability – Quality management across the pipeline
+**Accountability**: an independent look back at the whole pipeline. It gives findings and recommendations, not orders; each stage answers (adopted, declined with reason, deferred, open since). It works only on what the stages publish and has no access to them. https://github.com/finkeissen/accountability
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⬇️ interface ⬇️&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if STOP ➡️ put in Legacy
 
 
@@ -107,4 +111,4 @@ Status: actively maintained · sequentially evolving · deliberately minimal
 → Books: https://www.amazon.de/dp/B0F74J5ZD3
 
 
-**Current Research Stage**: The architectural framework is conceptually defined across all steps (0–5). Current active work focuses on the formal grammar of the `research-program` constraints and the execution logic of the `mms` pipeline interface. Validation is iterative: we test the pipeline by feeding it historically flawed scientific papers to verify if the hard STOP conditions reliably trigger where human peer-review historically failed.
+**Current Research Stage**: The architectural framework is conceptually defined across all steps (0–5); the **accountability** layer, which observes the pipeline from outside, is a first draft. Current active work focuses on the formal grammar of the `research-program` constraints and the execution logic of the `mms` pipeline interface. Validation is iterative: we test the pipeline by feeding it historically flawed scientific papers to verify if the hard STOP conditions reliably trigger where human peer-review historically failed.

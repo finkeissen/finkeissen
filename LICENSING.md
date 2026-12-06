@@ -16,6 +16,10 @@ repository.
 | **4 — Third-party material** | imported external data (e.g. WHO ICD-11 domain data in `matrix`) | original terms of the rights holder; these repositories grant no further rights | `matrix` |
 | **0 — Legacy archive** | inadmissible artefacts | **all rights reserved**; kept publicly readable for transparency and audit only — readability is not a licence grant | `legacy` |
 
+## Exception: `accountability`
+
+`accountability` is not in tier 2. Its `general/` folder is licensed **CC BY-NC-SA 4.0**; its `programme/` and `results/` folders are **all rights reserved** (publicly readable for transparency only). The repository's own `LICENSE` and `NOTICE` are operative.
+
 ## Attribution (tier 2)
 
 When reusing CC BY-SA 4.0 material, credit:
