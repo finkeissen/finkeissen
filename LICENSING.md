@@ -10,7 +10,7 @@ repository.
 
 | Tier | Scope | Licence | Where |
 |---|---|---|---|
-| **1 — Software** | source code of tools and engines | **AGPL-3.0** | `mms` (whole repository); `matrix` → folder `2_engine/` |
+| **1 — Software** | source code of tools and engines | **AGPL-3.0** | `mms` (whole repository); `matrix` → folder `2_engine/`; `life` → folder `workbench/scripts/` |
 | **2 — Epistemic artefacts** | text, schemas, knowledge instances, hypotheses, predictions | **CC BY-SA 4.0** | `research-program` (except `books/`), `matrix` (root), `hypotheses`, `predictions`, `invest`, `life` |
 | **3 — Books** | PDFs, titles and book material in `research-program/books/` | **not licensed — all rights reserved**; published teasers for personal reading only (no redistribution, modification or commercial use) | `research-program` → `books/` |
 | **4 — Third-party material** | imported external data (e.g. WHO ICD-11 domain data in `matrix`) | original terms of the rights holder; these repositories grant no further rights | `matrix` |
