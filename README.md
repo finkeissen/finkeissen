@@ -72,22 +72,22 @@ The following cyclical pipeline is a **constraint architecture for epistemic gov
 **Constraint execution and governance layer**: Enforces epistemic admissibility rules, STOP conditions, and knowledge transitions across the pipeline. The normative specification and prompt-based reference implementation are stable and usable. A complete native Python DBMS-style implementation is under active development but not yet finished.
 https://github.com/finkeissen/mms
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⬇️ interface ⬇️&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if STOP ➡️ put in Legacy
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⬇️ interface ⬇️&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if STOP ⤴️ put in Legacy
 
 ## 🧩 Step 3 – Matrix
 **Knowledge**: matrix registers admissible knowledge artifacts with their originating context. https://github.com/finkeissen/matrix
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⬇️ interface ⬇️&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if STOP ➡️ put in Legacy
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⬇️ interface ⬇️&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if STOP ⤴️ put in Legacy
 
 ## 🔍 Step 4 – Hypotheses
 **New ideas**: versioned, falsifiable claims derived from the epistemic core. https://github.com/finkeissen/hypotheses
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⬇️ interface ⬇️&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if STOP ➡️ put in Legacy
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⬇️ interface ⬇️&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if STOP ⤴️ put in Legacy
 
 ## 📈 Step 5 – Predictions
 **Planning**: operationally verifiable projections derived from hypotheses and matrix. https://github.com/finkeissen/predictions
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⬇️ interface ⬇️&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if STOP ➡️ put in Legacy
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⬇️ interface ⬇️&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if STOP ⤴️ put in Legacy
 
 ## 🧭 Step 6 – Accountability
 **State**: answerable. Sincerity calls for action; quality management and audit are that action. Accountability is the state it produces: an addressee, a named bearer, a trail, and an answer to every recommendation. It can be present or absent, and it can be checked at a given version. Credibility is what others attribute to a system in this state. It recommends, never orders; each stage answers (adopted, declined with reason, deferred, open since). https://github.com/finkeissen/accountability
