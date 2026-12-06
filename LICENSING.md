@@ -18,7 +18,7 @@ repository.
 
 ## Exception: `accountability`
 
-`accountability` is not in tier 2. Its `general/` folder is licensed **CC BY-NC-SA 4.0**; its `programme/` and `results/` folders are **all rights reserved** (publicly readable for transparency only). The repository's own `LICENSE` and `NOTICE` are operative.
+`accountability` is not in tier 2. Its `general/` folder is licensed **CC BY-NC-SA 4.0**; its `program/` and `results/` folders are **all rights reserved** (publicly readable for transparency only). The repository's own `LICENSE` and `NOTICE` are operative.
 
 ## Attribution (tier 2)
 
