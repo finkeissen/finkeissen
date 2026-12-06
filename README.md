@@ -37,7 +37,7 @@ The following cyclical pipeline is a **constraint architecture for epistemic gov
 - **matrix** — First curated knowledge instantiations (in active development)
 - **hypotheses** — Early stage with initial falsifiable claims
 - **predictions** — Early stage with verifiable projection artifacts
-- **accountability** — Credibility through sincerity and quality management; draft: general concepts, programme-specific parts not yet published
+- **accountability** — Credibility through sincerity in action; quality management and audit as tools; draft
 - **legacy** — Stable non-operational archive
 - **invest / life** — Application layers (varying maturity)
 
@@ -89,8 +89,8 @@ https://github.com/finkeissen/mms
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⬇️ interface ⬇️&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if STOP ➡️ put in Legacy
 
-## 🧭 Step 6 – Credibility: Sincerity & Quality Management
-**Stance**: seeing what is, deciding what shall become, and answering for it (accountability). Quality management and audit establish what is; sincerity asks what follows: who acts, who answers, what changes. Credibility is the result, not a claim. It recommends, never orders; each stage answers (adopted, declined with reason, deferred, open since). https://github.com/finkeissen/accountability
+## 🧭 Step 6 – Accountability
+**Credibility**: sincerity in action. What is said, what is done and what is checked agree, and where they do not, someone answers. Quality management and audit establish what is; accountability asks what follows: who acts, who answers, what changes. It recommends, never orders; each stage answers (adopted, declined with reason, deferred, open since). https://github.com/finkeissen/accountability
 
 ---
 
@@ -109,4 +109,4 @@ Status: actively maintained · sequentially evolving · deliberately minimal
 → Books: https://www.amazon.de/dp/B0F74J5ZD3
 
 
-**Current Research Stage**: The architectural framework is conceptually defined across all steps (0–6); step 6 (credibility: sincerity & quality management) is a first draft. Current active work focuses on the formal grammar of the `research-program` constraints and the execution logic of the `mms` pipeline interface. Validation is iterative: we test the pipeline by feeding it historically flawed scientific papers to verify if the hard STOP conditions reliably trigger where human peer-review historically failed.
+**Current Research Stage**: The architectural framework is conceptually defined across all steps (0–6); step 6 (accountability) is a first draft. Current active work focuses on the formal grammar of the `research-program` constraints and the execution logic of the `mms` pipeline interface. Validation is iterative: we test the pipeline by feeding it historically flawed scientific papers to verify if the hard STOP conditions reliably trigger where human peer-review historically failed.
