@@ -87,12 +87,10 @@ https://github.com/finkeissen/mms
 ## 📈 Step 5 – Predictions
 **Planning**: operationally verifiable projections derived from hypotheses and matrix. https://github.com/finkeissen/predictions
 
-## 🧭 Accountability – Quality management across the pipeline
-**Accountability**: an independent look back at the whole pipeline. It gives findings and recommendations, not orders; each stage answers (adopted, declined with reason, deferred, open since). It works only on what the stages publish and has no access to them. https://github.com/finkeissen/accountability
-
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⬇️ interface ⬇️&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if STOP ➡️ put in Legacy
 
-
+## 🧭 Step 6 – Accountability
+**Accountability**: an independent look back at the whole pipeline. It gives findings and recommendations, not orders; each stage answers (adopted, declined with reason, deferred, open since). It works only on what the stages publish and has no access to them. https://github.com/finkeissen/accountability
 
 ---
 
@@ -111,4 +109,4 @@ Status: actively maintained · sequentially evolving · deliberately minimal
 → Books: https://www.amazon.de/dp/B0F74J5ZD3
 
 
-**Current Research Stage**: The architectural framework is conceptually defined across all steps (0–5); the **accountability** layer, which observes the pipeline from outside, is a first draft. Current active work focuses on the formal grammar of the `research-program` constraints and the execution logic of the `mms` pipeline interface. Validation is iterative: we test the pipeline by feeding it historically flawed scientific papers to verify if the hard STOP conditions reliably trigger where human peer-review historically failed.
+**Current Research Stage**: The architectural framework is conceptually defined across all steps (0–6); step 6 (accountability) is a first draft. Current active work focuses on the formal grammar of the `research-program` constraints and the execution logic of the `mms` pipeline interface. Validation is iterative: we test the pipeline by feeding it historically flawed scientific papers to verify if the hard STOP conditions reliably trigger where human peer-review historically failed.
