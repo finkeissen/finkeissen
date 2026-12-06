@@ -37,7 +37,7 @@ The following cyclical pipeline is a **constraint architecture for epistemic gov
 - **matrix** — First curated knowledge instantiations (in active development)
 - **hypotheses** — Early stage with initial falsifiable claims
 - **predictions** — Early stage with verifiable projection artifacts
-- **accountability** — Credibility through sincerity in action; quality management and audit as tools; draft
+- **accountability** — The state of being answerable; quality management and audit as the action behind it; draft
 - **legacy** — Stable non-operational archive
 - **invest / life** — Application layers (varying maturity)
 
@@ -90,7 +90,7 @@ https://github.com/finkeissen/mms
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⬇️ interface ⬇️&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if STOP ➡️ put in Legacy
 
 ## 🧭 Step 6 – Accountability
-**Credibility**: sincerity in action. What is said, what is done and what is checked agree, and where they do not, someone answers. Quality management and audit establish what is; accountability asks what follows: who acts, who answers, what changes. It recommends, never orders; each stage answers (adopted, declined with reason, deferred, open since). https://github.com/finkeissen/accountability
+**State**: answerable. Sincerity calls for action; quality management and audit are that action. Accountability is the state it produces: an addressee, a named bearer, a trail, and an answer to every recommendation. It can be present or absent, and it can be checked at a given version. Credibility is what others attribute to a system in this state. It recommends, never orders; each stage answers (adopted, declined with reason, deferred, open since). https://github.com/finkeissen/accountability
 
 ---
 
