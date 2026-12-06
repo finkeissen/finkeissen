@@ -92,6 +92,8 @@ https://github.com/finkeissen/mms
 ## 🧭 Step 6 – Accountability
 **State**: answerable. Sincerity calls for action; quality management and audit are that action. Accountability is the state it produces: an addressee, a named bearer, a trail, and an answer to every recommendation. It can be present or absent, and it can be checked at a given version. Credibility is what others attribute to a system in this state. It recommends, never orders; each stage answers (adopted, declined with reason, deferred, open since). https://github.com/finkeissen/accountability
 
+Steps 0–6 describe **states**: roles, rules, results of runs. The processes, the running itself, belong to the application layers below.
+
 ---
 
 # Application
