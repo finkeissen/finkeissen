@@ -75,7 +75,7 @@ https://github.com/finkeissen/mms
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⬇️ interface ⬇️&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if STOP ⤴️ put in Legacy
 
 ## 🧩 Step 3 – Matrix
-**Knowledge**: matrix registers admissible knowledge artifacts with their originating context. History is part of the matrix as far as it consists of facts about the past; hypotheses belong in Step 4. https://github.com/finkeissen/matrix
+**Knowledge**: matrix registers admissible knowledge artifacts with their originating context. History is part of the matrix as far as it consists of facts about the past. A hypothesis can be recorded there too, not as a fact but as a hypothesis about facts: that it exists is a fact. Its testing belongs in Step 4. https://github.com/finkeissen/matrix
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⬇️ interface ⬇️&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if STOP ⤴️ put in Legacy
 
