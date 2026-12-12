@@ -80,36 +80,38 @@ What the program becomes beyond this — the applications it enables — will be
 ## 🗑️ Step 0 – Legacy
 **Garbage collection**: Active sink for inadmissible or unresolved artifacts. https://github.com/finkeissen/legacy
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⬇️ interface ⬇️
-
 ## 🔬 Step 1 – Research-Program
 **Foundation**: epistemic admissibility rules, STOP conditions, and core grammar. https://github.com/finkeissen/research-program
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⬇️ interface ⬇️
 
 ## ⚙️ Step 2 – Matrix-Management-System (MMS)
 **Constraint execution and governance layer**: Enforces epistemic admissibility rules, STOP conditions, and knowledge transitions across the pipeline. The normative specification and prompt-based reference implementation are stable and usable. A complete native Python DBMS-style implementation is under active development but not yet finished. It holds the schema: the form every entry must have.
 https://github.com/finkeissen/mms
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⬇️ interface ⬇️&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if STOP ⤴️ put in Legacy
-
 ## 🧩 Step 3 – Matrix
 **Knowledge**: matrix registers admissible knowledge artifacts with their originating context. History is part of the matrix as far as it consists of facts about the past. A hypothesis can be recorded there too, not as a fact but as a hypothesis about facts: that it exists is a fact. Its testing belongs in Step 4. The matrix holds the content (data) stored under the schema of Step 2; it changes only through a verdict recorded in Step 4. https://github.com/finkeissen/matrix
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⬇️ interface ⬇️&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if STOP ⤴️ put in Legacy
 
 ## 🔍 Step 4 – Hypotheses
 **New ideas**: versioned, falsifiable claims derived from the epistemic core. Same logic as the matrix, with its own schema (claim, test rule, run state, verdict). It is the append-only log of what was tested and with what outcome; it points to the run and to the stored result, and holds neither. https://github.com/finkeissen/hypotheses
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⬇️ interface ⬇️&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if STOP ⤴️ put in Legacy
-
 ## 📈 Step 5 – Predictions
 **Planning**: operationally verifiable projections derived from hypotheses and matrix. https://github.com/finkeissen/predictions
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⬇️ interface ⬇️&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if STOP ⤴️ put in Legacy · feedback ⤴️ hypotheses, matrix
-
 ## 🧭 Step 6 – Accountability
 **State**: answerable. Sincerity calls for action; quality management and audit are that action. Accountability is the state it produces: an addressee, a named bearer, a trail, and an answer to every recommendation. It can be present or absent, and it can be checked at a given version. Credibility is what others attribute to a system in this state. It recommends, never orders; each stage answers (adopted, declined with reason, deferred, open since). https://github.com/finkeissen/accountability
+
+```mermaid
+flowchart TD
+    L["🗑️ Step 0 – Legacy"] -->|"candidates"| R["🔬 Step 1 – Research-Program"]
+    R -->|"interface_rp_mms"| M["⚙️ Step 2 – MMS"]
+    M -->|"interface_mms_matrix"| X["🧩 Step 3 – Matrix"]
+    X -->|"contract pending"| H["🔍 Step 4 – Hypotheses"]
+    H -->|"interface_hyp_pred"| P["📈 Step 5 – Predictions"]
+    P -->|"INTERFACES (internal)"| A["🧭 Step 6 – Accountability"]
+    M -.->|"STOP ⤴️ Legacy"| L
+    X -.->|"STOP ⤴️ Legacy"| L
+    H -.->|"STOP ⤴️ Legacy"| L
+    P -.->|"STOP ⤴️ Legacy · feedback ⤴️ Hypotheses, Matrix"| L
+```
 
 Steps 0–6 describe **states**: roles, rules, results of runs. The processes, the running itself (the test runs), belong to the application layers below.
 
