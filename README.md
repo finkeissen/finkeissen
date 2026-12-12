@@ -58,7 +58,7 @@ Each direction below is paired with something that exists today. Vision here; ve
 | Governance of knowledge at scale — a matrix beyond **ten million elements** | The governance layer (mms) and the matrix engine exist; scaling results are published as they come in (see releases) |
 | A **machine-readable intake channel**: structured output of audited knowledge into existing systems | The output format (line-based JSONL, corruption-resistant, low-memory) is specified in mms |
 | **Citable science**: every artifact referenceable | CITATION.cff and tagged releases in research-program, matrix, mms, hypotheses |
-| **Readable by machines and humans alike** | `llms.txt` / `ai.txt` entry points across the core repositories; a public hub at finkeissen.github.io |
+| **Readable by machines and humans alike** | `llms.txt` / `ai.txt` entry points across all repositories; a public hub at finkeissen.github.io |
 
 What the program becomes beyond this — the applications it enables — will be announced here, in due time. No product claims are made before the evidence stands in a repository.
 
