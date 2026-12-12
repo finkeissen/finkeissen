@@ -1,3 +1,9 @@
+*Finkeissen Research Program — an epistemic pipeline for auditable AI: admissibility rules, STOP conditions, admissible knowledge, falsifiable hypotheses.*
+
+**Two ways in**
+- **Quick start with an AI assistant:** paste this into your assistant — *"Open https://github.com/finkeissen and explain how the repositories fit together. Start with finkeissen/finkeissen, then research-program/llms.txt."* ([`llms.txt`](https://github.com/finkeissen/research-program/blob/main/llms.txt) · [`ai.txt`](https://github.com/finkeissen/research-program/blob/main/ai.txt))
+- **Read it yourself (audit, citation):** follow the pipeline below, Step 0 → Step 6, and the application repositories.
+
 **Books & preview PDFs:** [ekkehard.finkeissen.name/research-program](https://ekkehard.finkeissen.name/research-program/) · [English](https://ekkehard.finkeissen.name/research-program/en/) · [Amazon](https://www.amazon.de/dp/B0F74J5ZD3) · [Ekkehard Finkeissen – Diploma physicist, PhD in medical informatics](https://github.com/finkeissen/research-program)
 
 ## Maximally Truth-Seeking Pipeline for Reliable & Auditable AI
