@@ -4,7 +4,7 @@
 - **Quick start with an AI assistant:** paste this into your assistant — *"Open https://github.com/finkeissen and explain how the repositories fit together. Start with finkeissen/finkeissen, then research-program/llms.txt."* ([`llms.txt`](https://github.com/finkeissen/research-program/blob/main/llms.txt) · [`ai.txt`](https://github.com/finkeissen/research-program/blob/main/ai.txt))
 - **Read it yourself (audit, citation):** follow the pipeline below, Step 0 → Step 6, and the application repositories.
 
-**Books & preview PDFs:** [ekkehard.finkeissen.name/research-program](https://ekkehard.finkeissen.name/research-program/) · [English](https://ekkehard.finkeissen.name/research-program/en/) · [Amazon](https://www.amazon.de/dp/B0F74J5ZD3) · [Research program repository](https://github.com/finkeissen/research-program)
+**Books & preview PDFs:** [finkeissen.github.io/research-program](https://finkeissen.github.io/research-program/) · [English](https://finkeissen.github.io/research-program/en/) · [Amazon](https://www.amazon.de/dp/B0F74J5ZD3) · [Research program repository](https://github.com/finkeissen/research-program)
 
 ## Maximally Truth-Seeking Pipeline for Reliable & Auditable AI
 
@@ -48,6 +48,19 @@ The following cyclical pipeline is a **constraint architecture for epistemic gov
 - **invest / life** — Application layers (varying maturity)
 
 **Overall**: Actively maintained · Sequentially evolving · Deliberately minimal. Not yet a production-ready framework. Contributions welcome under the architectural constraints of the research-program.
+
+## Where this goes — and what already stands
+
+Each direction below is paired with something that exists today. Vision here; verification in the repositories.
+
+| Direction | Already standing |
+|---|---|
+| Governance of knowledge at scale — a matrix beyond **ten million elements** | The governance layer (mms) and the matrix engine exist; scaling results are published as they come in (see releases) |
+| A **machine-readable intake channel**: structured output of audited knowledge into existing systems | The output format (line-based JSONL, corruption-resistant, low-memory) is specified in mms |
+| **Citable science**: every artifact referenceable | CITATION.cff and tagged releases in research-program, matrix, mms, hypotheses |
+| **Readable by machines and humans alike** | `llms.txt` / `ai.txt` entry points across the core repositories; a public hub at finkeissen.github.io |
+
+What the program becomes beyond this — the applications it enables — will be announced here, in due time. No product claims are made before the evidence stands in a repository.
 
 **The Epistemic Problem: Human Defensiveness & AI Hallucination**: Human researchers, driven by conscious or unvoiced defense mechanisms (such as rationalization or selective bias), routinely omit the exact boundaries of their claims to protect their hypotheses. Modern AI systems ingest these un-bound generalizations and scale them into hallucinations. This pipeline acts as an uncompromising logical counter-measure.
 
