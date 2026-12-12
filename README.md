@@ -6,7 +6,7 @@
 
 **Books & preview PDFs:** [finkeissen.github.io/research-program](https://finkeissen.github.io/research-program/) · [English](https://finkeissen.github.io/research-program/en/) · [Amazon](https://www.amazon.de/dp/B0F74J5ZD3) · [Research program repository](https://github.com/finkeissen/research-program)
 
-## Maximally Truth-Seeking Pipeline for Reliable & Auditable AI
+## Maximally Truth-Seeking Pipeline for<br>Reliable & Auditable AI
 
 *This repository documents an evolving research-program dedicated to establishing structural logical rigor, rather than presenting a finished software product.*
 
