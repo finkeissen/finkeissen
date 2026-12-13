@@ -1,0 +1,29 @@
+# Finkeissen Research Program — Overview
+
+> Central entry point to the Ekkehard Finkeissen Research Architecture:
+> an epistemic pipeline for auditable AI. All repositories form one pipeline
+> and are meant to be read together; this file routes machines and assistants
+> to the right repository in one step.
+
+The pipeline in one line: admissibility rules come before any claim — a
+statement not bound to a concrete problem context is inadmissible and
+processing stops (legacy → research-program → matrix → hypotheses →
+predictions → mms → accountability → invest → life).
+
+Repositories, in pipeline order:
+
+- [finkeissen/finkeissen](https://github.com/finkeissen/finkeissen): central entry point, pipeline overview, quick start for humans and AI assistants
+- [finkeissen/legacy](https://github.com/finkeissen/legacy): legacy layer — inadmissible statements and why they fail (admissibility rules, STOP conditions)
+- [finkeissen/research-program](https://github.com/finkeissen/research-program): analytics layer — book manifests, full-text Markdown editions, audit metadata; machine-readable entry [`llms.txt`](https://github.com/finkeissen/research-program/blob/main/llms.txt)
+- [finkeissen/matrix](https://github.com/finkeissen/matrix): matrix artifacts — problem–pattern structure with verification index
+- [finkeissen/hypotheses](https://github.com/finkeissen/hypotheses): falsifiable claims layer within the epistemic architecture
+- [finkeissen/predictions](https://github.com/finkeissen/predictions): verifiable predictions derived from the hypotheses layer
+- [finkeissen/mms](https://github.com/finkeissen/mms): MMS — DBMS-based memory and stabilisation layer
+- [finkeissen/accountability](https://github.com/finkeissen/accountability): quality-management layer — accountability and audit trails
+- [finkeissen/invest](https://github.com/finkeissen/invest): functional framework for investing time, energy, money, and resources
+- [finkeissen/life](https://github.com/finkeissen/life): architectural art project structurally grounded in the research program, formally independent
+- [finkeissen/finkeissen.github.io](https://github.com/finkeissen/finkeissen.github.io): website source; books and preview PDFs at [finkeissen.github.io/research-program](https://finkeissen.github.io/research-program/)
+
+Optional entry text for assistants: *"Open https://github.com/finkeissen and
+explain how the repositories fit together. Start with finkeissen/finkeissen,
+then research-program/llms.txt."*
