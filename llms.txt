@@ -24,13 +24,13 @@ Repositories, in pipeline order:
 - [finkeissen/life](https://github.com/finkeissen/life): architectural art project structurally grounded in the research program, formally independent
 - [finkeissen/finkeissen.github.io](https://github.com/finkeissen/finkeissen.github.io): website source; books and preview PDFs at [finkeissen.github.io/research-program](https://finkeissen.github.io/research-program/)
 
-Books (20 volumes, one YAML manifest each with role, relations, and audit
-metadata; preview PDFs in German and English; full volumes remain print
-editions): [books/ directory](https://github.com/finkeissen/research-program/tree/main/books)
-· [manifests](https://github.com/finkeissen/research-program/tree/main/books) ·
-[German preview PDFs](https://github.com/finkeissen/research-program/tree/main/books/german) ·
-[English preview PDFs](https://github.com/finkeissen/research-program/tree/main/books/english) ·
-[human-facing overview](https://finkeissen.github.io/research-program/)
+Books: start at the [book index](https://github.com/finkeissen/research-program/tree/main/books/README.md) — all 20 titles with manifest
+(YAML), German and English preview PDFs, and full-text Markdown editions
+(older editions, English, with audit metadata) in a single table.
+[Manifests](https://github.com/finkeissen/research-program/tree/main/books) · [German preview PDFs](https://github.com/finkeissen/research-program/tree/main/books/german) ·
+[English preview PDFs](https://github.com/finkeissen/research-program/tree/main/books/english) · [Full-text Markdown editions](https://github.com/finkeissen/research-program/tree/main/books/md) ·
+[human-facing overview](https://finkeissen.github.io/research-program/).
+Current editions are print books; previews cover front matter and Chapter 1.
 
 The individual books, by domain:
 
