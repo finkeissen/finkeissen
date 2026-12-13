@@ -24,6 +24,37 @@ Repositories, in pipeline order:
 - [finkeissen/life](https://github.com/finkeissen/life): architectural art project structurally grounded in the research program, formally independent
 - [finkeissen/finkeissen.github.io](https://github.com/finkeissen/finkeissen.github.io): website source; books and preview PDFs at [finkeissen.github.io/research-program](https://finkeissen.github.io/research-program/)
 
+Books (20 volumes, one YAML manifest each with role, relations, and audit
+metadata; preview PDFs in German and English; full volumes remain print
+editions): [books/ directory](https://github.com/finkeissen/research-program/tree/main/books)
+· [manifests](https://github.com/finkeissen/research-program/tree/main/books) ·
+[German preview PDFs](https://github.com/finkeissen/research-program/tree/main/books/german) ·
+[English preview PDFs](https://github.com/finkeissen/research-program/tree/main/books/english) ·
+[human-facing overview](https://finkeissen.github.io/research-program/)
+
+The individual books, by domain:
+
+- [Bootloader for the Research Program](https://github.com/finkeissen/research-program/tree/main/books/bootloader.yaml) — orientation and entry
+- [Mature Companies as AI 3.0](https://github.com/finkeissen/research-program/tree/main/books/ai-3-0.yaml)
+- [Ego — A Journey Without Space and Time](https://github.com/finkeissen/research-program/tree/main/books/ego.yaml)
+- [Research Program Applied Ontology — Are Data, Information and Knowledge Real?](https://github.com/finkeissen/research-program/tree/main/books/ontology.yaml)
+- [Research Program in 7 Layers of Thinking — A Framework for Philosophical Orientation](https://github.com/finkeissen/research-program/tree/main/books/seven-layers-thinking.yaml)
+- [Research Program God — From Wish to Examination](https://github.com/finkeissen/research-program/tree/main/books/god.yaml)
+- [Research Program Spacetime — Game-Theoretic Entry into Physics and Chemistry](https://github.com/finkeissen/research-program/tree/main/books/raumzeit.yaml)
+- [Research Program Physics — Exploring the Atomic Context](https://github.com/finkeissen/research-program/tree/main/books/physics.yaml)
+- [The Physics Effect](https://github.com/finkeissen/research-program/tree/main/books/physics-effect.yaml)
+- [Research Program Chemistry — Emergent Objectification of Matter](https://github.com/finkeissen/research-program/tree/main/books/chemistry.yaml)
+- [Research Program Life-Lies — Architecture of Human Self-Deception](https://github.com/finkeissen/research-program/tree/main/books/life-lies.yaml)
+- [Research Program Psychology — Maturity as Structural Capacity](https://github.com/finkeissen/research-program/tree/main/books/psychology.yaml)
+- [Research Program Family — Passing on Life](https://github.com/finkeissen/research-program/tree/main/books/family.yaml)
+- [Research Program Medicine — Knowledge & AI in Service of Health](https://github.com/finkeissen/research-program/tree/main/books/medicine.yaml)
+- [Research Program Dentistry — Knowledge & AI in Service of Health](https://github.com/finkeissen/research-program/tree/main/books/dentistry.yaml)
+- [Research Program Legal Law — Knowledge & AI in Service of Justice](https://github.com/finkeissen/research-program/tree/main/books/legal-law.yaml)
+- [Research Program State — Testing Instead of Theory](https://github.com/finkeissen/research-program/tree/main/books/staat.yaml)
+- [Research Program Economics — Sincerity in the Macro-Organism World](https://github.com/finkeissen/research-program/tree/main/books/economics.yaml)
+- [Research Program Politics — The Power of Humility](https://github.com/finkeissen/research-program/tree/main/books/politics.yaml)
+- [Research Program Revolution — From Hostile Rupture to Peaceful Development](https://github.com/finkeissen/research-program/tree/main/books/revolution.yaml)
+
 Optional entry text for assistants: *"Open https://github.com/finkeissen and
 explain how the repositories fit together. Start with finkeissen/finkeissen,
 then research-program/llms.txt."*
